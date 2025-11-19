@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import express, { Request, Response } from "express";
 import { SSEServerTransport } from "@modelcontextprotocol/sdk/server/sse.js";
 import { createServer } from "@playwright/mcp";

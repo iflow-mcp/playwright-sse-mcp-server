@@ -1,11 +1,15 @@
 {
-  "name": "playwright-sse-mcp-server",
+  "name": "@iflow-mcp/playwright-sse-mcp-server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Playwright MCP server with SSE transport for browser automation",
+  "main": "dist/index.js",
+  "bin": {
+    "playwright-sse-mcp-server": "./dist/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node src/index.ts"
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
   },
   "repository": {
     "type": "git",
